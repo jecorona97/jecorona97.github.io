@@ -192,19 +192,6 @@ Correct structure:
 
 ---
 
-## Repo / push access
-
-Ed's GitHub is `jecorona97`. Changes are submitted via PRs from `edbot222`'s fork (`edbot222/jecorona97.github.io`). edbot222 does not have direct push access to `jecorona97/jecorona97.github.io`.
-
-Always push to `fork` remote, then open a PR targeting `jecorona97/jecorona97.github.io:master`.
-
-```bash
-git push fork <branch-name>
-gh pr create --repo jecorona97/jecorona97.github.io --base master --head edbot222:<branch-name> ...
-```
-
----
-
 ## Assets
 
 - `me.jpg` — Ed's profile photo. Currently unused in HTML. Could be added to the header section if a photo is ever wanted.
